@@ -1,0 +1,20 @@
+Čadca SIMBus – webová aplikácia pre Synology
+
+1. Balíky: v Centre balíkov nainštaluj "Web Station".
+2. Súbory: cez File Station otvor priečinok "web" a rozbaľ doň tento ZIP. Vznikne web/simbus.
+   Skúška doma: http://IP-ADRESA-SERVERA/simbus/ (hra pôjde, ale bez režimu bez internetu).
+3. Adresa: Ovládací panel > Externý prístup > DDNS > Pridať, poskytovateľ Synology, vyber meno
+   (napr. mojemeno.synology.me) a zapni certifikát od Let's Encrypt.
+4. Router: presmeruj port 443 na Synology. Port 80 treba len na vydanie a obnovu certifikátu.
+   Port 5000 a 5001 (správa servera) von neotváraj.
+5. Hotová adresa: https://mojemeno.synology.me/simbus/
+
+Telefón
+- iPhone: otvor adresu v Safari, Zdieľať > Pridať na plochu.
+- Android: otvor v Chrome, menu > Pridať na plochu / Inštalovať.
+Prvýkrát počkaj asi minútu s otvorenou hrou, uloží sa do telefónu. Potom ide aj bez internetu.
+
+Nová verzia: prepíš súbory v priečinku simbus. Telefón si ju stiahne pri ďalšom spustení
+a zobrazí pri tom nasledujúcom.
+
+Adresu môže otvoriť každý, kto ju pozná.
